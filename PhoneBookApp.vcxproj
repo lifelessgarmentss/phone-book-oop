@@ -105,10 +105,13 @@
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>D:\sql\include</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>D:\sql\lib</AdditionalLibraryDirectories>
+      <AdditionalDependencies>libpq.lib</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -134,6 +137,7 @@
     <ClCompile Include="IDataStorage.cpp" />
     <ClCompile Include="PhoneBookApp.cpp" />
     <ClCompile Include="PhoneNumber.cpp" />
+    <ClCompile Include="PostgresStorage.cpp" />
     <ClCompile Include="Validator.cpp" />
   </ItemGroup>
   <ItemGroup>
@@ -143,6 +147,7 @@
     <ClInclude Include="FileStorage.h" />
     <ClInclude Include="IDataStorage.h" />
     <ClInclude Include="PhoneNumber.h" />
+    <ClInclude Include="PostgresStorage.h" />
     <ClInclude Include="Validator.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
