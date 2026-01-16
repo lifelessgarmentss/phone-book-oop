@@ -1,0 +1,2 @@
+Ivan;Petrov;;;;ivan@mail.com;mobile,+78121234567
+Daniil;Martynov;;;;dmdam@mail.ru;mobile,+79500407016
